@@ -2,7 +2,7 @@
 
 AI course project (CSB2104), Badr University in Assiut.
 
-**Team members:** Mohamed Mahmoud Gad El-Rab, Mohamed Alaa El-Din Abdel-Daim
+**Team members:** Mohamed Jad, Muhammad Alaa Al-Din, Mohamed Alaa Gouda
 
 ## Goal
 Decide whether a banknote is genuine (0) or forged (1) from four numbers extracted from its image (variance, skewness, curtosis, entropy).
